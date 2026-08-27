@@ -40,7 +40,6 @@ final class AppStateTests: XCTestCase {
             SwitchRequest(displayID: "display-1", mode: target),
             SwitchRequest(displayID: "display-1", mode: original)
         ])
-        XCTAssertEqual(state.lastError, "切换失败，已恢复")
+        XCTAssertEqual(state.lastError, L10n.string("error.switchFailedAndRestored"))
     }
 }
-

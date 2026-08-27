@@ -1,0 +1,18 @@
+"display.builtIn" = "内建显示器";
+"display.external" = "显示器 %@";
+
+"error.switchFailed" = "切换失败";
+"error.switchFailedAndRestored" = "切换失败，已恢复";
+
+"menu.title" = "屏幕切换";
+"menu.noDisplays" = "未找到显示器";
+"menu.refreshDisplays" = "刷新显示器";
+"menu.launchAtLogin" = "登录时启动";
+"menu.privacyPolicy" = "隐私政策";
+"menu.quit" = "退出";
+"menu.currentMode" = "当前：%@";
+"menu.currentModeUnknown" = "当前：未知";
+"menu.favorites" = "收藏";
+"menu.favoriteCurrentMode" = "收藏当前显示模式";
+"menu.setAutoRestoreMode" = "将当前模式设为自动恢复模式";
+"menu.autoRestore" = "自动恢复";

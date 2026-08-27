@@ -3,6 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "ScreenChange",
+    defaultLocalization: "en",
     platforms: [
         .macOS(.v15)
     ],

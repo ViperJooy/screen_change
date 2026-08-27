@@ -31,9 +31,9 @@ final class AppState {
 
         if let previousMode {
             _ = displayService.setMode(previousMode, for: display.id)
-            lastError = "切换失败，已恢复"
+            lastError = L10n.string("error.switchFailedAndRestored")
         } else {
-            lastError = "切换失败"
+            lastError = L10n.string("error.switchFailed")
         }
         refreshDisplays()
     }

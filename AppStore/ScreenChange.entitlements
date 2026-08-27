@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Mac App Store distribution requires App Sandbox. -->
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+    <!-- Embed the App Store distribution profile's application identifier so
+         App Store validation recognises the binary as the right app. -->
+    <key>com.apple.application-identifier</key>
+    <string>FHMCTY9P93.com.viperjooy.ScreenChange</string>
+</dict>
+</plist>

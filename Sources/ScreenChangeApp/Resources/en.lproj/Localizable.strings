@@ -1,0 +1,18 @@
+"display.builtIn" = "Built-in Display";
+"display.external" = "Display %@";
+
+"error.switchFailed" = "Unable to switch display mode";
+"error.switchFailedAndRestored" = "Unable to switch display mode; the previous mode was restored";
+
+"menu.title" = "Screen Change";
+"menu.noDisplays" = "No Displays Found";
+"menu.refreshDisplays" = "Refresh Displays";
+"menu.launchAtLogin" = "Launch at Login";
+"menu.privacyPolicy" = "Privacy Policy";
+"menu.quit" = "Quit";
+"menu.currentMode" = "Current: %@";
+"menu.currentModeUnknown" = "Current: Unknown";
+"menu.favorites" = "Favorites";
+"menu.favoriteCurrentMode" = "Favorite Current Mode";
+"menu.setAutoRestoreMode" = "Set Current as Auto Restore Mode";
+"menu.autoRestore" = "Auto Restore";

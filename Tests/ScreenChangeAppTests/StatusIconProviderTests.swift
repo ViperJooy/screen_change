@@ -8,6 +8,6 @@ final class StatusIconProviderTests: XCTestCase {
 
         XCTAssertNotNil(image)
         XCTAssertEqual(image?.size, NSSize(width: 18, height: 18))
-        XCTAssertTrue(image?.isTemplate == false)
+        XCTAssertTrue(image?.isTemplate == true)
     }
 }

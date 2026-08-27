@@ -136,7 +136,7 @@ swift test
 scripts/build-app.sh
 ```
 
-生成的 App 位于：
+生成的 App 位于构建产物目录（脚本会在末尾输出具体路径）。
 
 ```text
 .build/release/ScreenChange.app
@@ -148,11 +148,27 @@ scripts/build-app.sh
 mkdir -p dist
 hdiutil create \
   -volname "ScreenChange" \
-  -srcfolder ".build/release/ScreenChange.app" \
+  -srcfolder "<build-app.sh 输出的 ScreenChange.app 路径>" \
   -ov \
   -format UDZO \
   "dist/ScreenChange-0.1.0.dmg"
 ```
+
+## Mac App Store 发布
+
+项目附带了 App Store 发布配置和清单，见 [`docs/app-store/APP_STORE_CONNECT.md`](docs/app-store/APP_STORE_CONNECT.md)。
+
+这是一次性买断付费应用：价格在 App Store Connect 的 **Pricing and Availability** 中设置，不需要在 App 内接入 StoreKit。提交商店包前，使用你的正式 Bundle ID、版本号、构建号和 Mac App Store 分发证书运行：
+
+```bash
+BUNDLE_ID=com.yourcompany.ScreenChange VERSION=1.0.0 BUILD=1 \
+SIGNING_IDENTITY='3rd Party Mac Developer Application: Your Company (TEAMID)' \
+INSTALLER_SIGNING_IDENTITY='3rd Party Mac Developer Installer: Your Company (TEAMID)' \
+PROVISIONING_PROFILE=/path/to/Mac_App_Store.provisionprofile \
+scripts/build-app-store.sh
+```
+
+脚本会启用 App Sandbox、写入隐私清单、复制 SwiftPM 资源、嵌入对应的 provisioning profile、验证代码签名并生成可上传的 `.pkg`。请先在 Archive/沙盒签名版本中完整测试显示器切换和登录启动功能。
 
 ## 技术实现
 

@@ -79,9 +79,9 @@ final class QuartzDisplayService: DisplayServicing {
 
     private func displayName(for displayID: CGDirectDisplayID) -> String {
         if CGDisplayIsBuiltin(displayID) != 0 {
-            return "Built-in Display"
+            return L10n.string("display.builtIn")
         }
-        return "Display \(displayID)"
+        return L10n.format("display.external", String(displayID))
     }
 
     private func normalizedRefreshRate(_ refreshRate: Double) -> Double {
